@@ -1,0 +1,4 @@
+/bin/
+/drifter
+*.test
+.DS_Store
